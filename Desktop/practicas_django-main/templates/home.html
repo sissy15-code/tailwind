@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-highest": "#dae2fd", "on-primary-fixed": "#250059", "on-secondary-container": "#fffbff", "on-surface-variant": "#4a4455", "inverse-on-surface": "#eef0ff", "background": "#faf8ff", "on-tertiary-fixed-variant": "#5516be", "surface-container-low": "#f2f3ff", "surface-container-lowest": "#ffffff", "error-container": "#ffdad6", "surface-dim": "#d2d9f4", "tertiary-fixed-dim": "#d0bcff", "secondary": "#712ae2", "error": "#ba1a1a", "primary-fixed": "#ebddff", "primary-fixed-dim": "#d3bbff", "on-tertiary": "#ffffff", "secondary-fixed-dim": "#d2bbff", "on-error": "#ffffff", "primary-container": "#6d28d9", "tertiary-fixed": "#e9ddff", "inverse-surface": "#283044", "on-primary-container": "#dac5ff", "tertiary-container": "#6733d0", "outline": "#7b7486", "secondary-fixed": "#eaddff", "on-secondary-fixed": "#25005a", "surface-container": "#eaedff", "on-primary": "#ffffff", "surface-bright": "#faf8ff", "on-background": "#131b2e", "on-primary-fixed-variant": "#5b00c5", "secondary-container": "#8a4cfc", "on-surface": "#131b2e", "on-secondary-fixed-variant": "#5a00c6", "surface": "#faf8ff", "surface-container-high": "#e2e7ff", "tertiary": "#4f06b9", "on-error-container": "#93000a", "inverse-primary": "#d3bbff", "on-tertiary-fixed": "#23005c", "surface-variant": "#dae2fd", "outline-variant": "#ccc3d7", "on-tertiary-container": "#d8c6ff", "surface-tint": "#7331df", "primary": "#5300b7", "on-secondary": "#ffffff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "gutter-sm": "1rem", "margin": "2rem", "gutter": "1.5rem", "margin-mobile": "1.25rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-2xl": "4rem", "space-lg": "1.5rem", "space-3xl": "6rem" }, "fontFamily": { "headline-sm": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "caption": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "display-hero": ["Plus Jakarta Sans"], "display-hero-mobile": ["Plus Jakarta Sans"] }, "fontSize": { "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "caption": ["12px", { "lineHeight": "16px", "letterSpacing": "0em", "fontWeight": "400" }], "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" }], "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.025em", "fontWeight": "700" }] } } } };</script></head><body class="bg-surface text-on-surface font-body-md text-body-md"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,23,42,0.04)]"><div class="h-20 w-full max-w-[1280px] mx-auto px-margin-mobile lg:px-margin flex items-center justify-between"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm" data-path="landing-page" href="#"><img alt="PulseForm Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1W6g7UcTkBaRZsiGEAa5lLTehtYd9FNFgiwKFzjq3mkXGq4G610QUudRP9WtCNhY3RQm1Ew8zBkpGNU19-1pfOfH9QwX3ECGArVwDSbJxzgfz-n7K51tLU1zFFRo34_qTuKjkWQZbJXfqiGr1E937ADGsCsbQ7r_U0NNIhxH9DxJm7IjfQjxwYZNW2LUCoDPv6WgWifh7VWeiE0saObxDsuG62fxMe9utW5MLmu3iInTV3w0ow4TjT5PiZG"/><span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight">PulseForm</span></a><nav class="hidden lg:flex items-center gap-space-lg ml-space-md" data-active-classes="text-primary font-bold"><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="caracteristicas" href="#">Características</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="plantillas" href="#">Plantillas</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="casos-de-uso" href="#">Casos de uso</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="precios" href="#">Precios</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="recursos" href="#">Recursos</a></nav></div><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center justify-center font-label-md text-label-md text-on-surface-variant hover:text-primary px-space-md py-space-sm transition-colors" data-path="iniciar-sesion" href="#">Iniciar sesión</a><a class="inline-flex items-center justify-center font-label-md text-label-md bg-primary-container text-on-primary hover:bg-tertiary-container px-space-lg py-space-sm rounded-lg shadow-[0_4px_12px_rgba(109,40,217,0.25)] hover:shadow-[0_8px_18px_-4px_rgba(109,40,217,0.4)] transition-all" data-path="registro" href="#">Crear encuesta gratis</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- HERO SECTION -->
+<section class="relative w-full overflow-hidden bg-surface pt-space-xl pb-space-3xl">
+<!-- Ambient Luminous Violet Glow -->
+<div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[450px] bg-secondary-container/10 rounded-full blur-[120px] pointer-events-none -z-0"></div>
+<div class="relative z-10 w-full max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Left Hero Copy -->
+<div class="lg:col-span-7 flex flex-col items-start gap-space-md text-left">
+<!-- Notification Pill -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed-variant text-label-sm font-label-sm shadow-sm transition-all hover:bg-surface-container-highest cursor-pointer">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span>✨ Nueva función: Análisis de respuestas con IA en tiempo real</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+<!-- Main Value Prop Headline -->
+<h1 class="font-display-hero text-display-hero text-on-surface tracking-tight max-w-2xl">
+            Crea encuestas que la gente <span class="text-primary-container italic font-extrabold underline decoration-secondary/30 decoration-wavy decoration-2">realmente</span> quiere responder
+          </h1>
+<!-- Body Description -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+            Diseña formularios interactivos, encuestas de satisfacción (CSAT/NPS) y sondeos de mercado en minutos. Obtén hasta un <strong class="text-on-surface font-semibold">40% más de tasa de respuesta</strong> sin fricción.
+          </p>
+<!-- CTAs Group -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs w-full sm:w-auto">
+<a class="h-[52px] px-space-xl rounded-lg bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs shadow-[0_8px_20px_-4px_rgba(109,40,217,0.35)] hover:bg-tertiary-container hover:shadow-[0_12px_24px_-4px_rgba(109,40,217,0.5)] transition-all" data-path="registro" href="#">
+<span>Empezar gratis — Sin tarjeta</span>
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+</a>
+<button class="h-[52px] px-space-lg rounded-lg bg-surface-container-lowest text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs shadow-[0_2px_8px_rgba(15,23,42,0.06)] hover:bg-surface-container-low transition-all" id="btn-open-demo">
+<span class="material-symbols-outlined text-primary text-[22px]" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+<span>Ver demo interactiva</span>
+</button>
+</div>
+<!-- Trust Badges & Ratings -->
+<div class="pt-space-md flex flex-wrap items-center gap-space-lg text-on-surface-variant">
+<div class="flex items-center -space-x-2">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed font-label-sm text-label-sm font-bold shadow-sm">MR</div>
+<div class="w-9 h-9 rounded-full bg-primary-fixed-dim flex items-center justify-center text-on-primary-fixed font-label-sm text-label-sm font-bold shadow-sm">SP</div>
+<div class="w-9 h-9 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface font-label-sm text-label-sm font-bold shadow-sm">AL</div>
+<div class="w-9 h-9 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-bold shadow-sm">+25k</div>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<div class="flex text-amber-500">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">4.9 / 5</span>
+</div>
+<p class="font-caption text-caption text-on-surface-variant">En G2 Crowd, Capterra y ProductHunt</p>
+</div>
+</div>
+</div>
+<!-- Right Interactive Live Survey Preview -->
+<div class="lg:col-span-5 relative mt-space-xl lg:mt-0">
+<!-- Ambient Glow Pill on back -->
+<div class="absolute -top-6 -right-6 w-32 h-32 bg-primary-fixed rounded-full blur-2xl opacity-60"></div>
+<!-- Floating Survey Simulation Card -->
+<div class="relative bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_20px_40px_-12px_rgba(109,40,217,0.12),0_4px_16px_rgba(15,23,42,0.04)] transition-all">
+<!-- Survey Mock Header -->
+<div class="flex items-center justify-between pb-space-sm mb-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+<span class="font-caption text-caption uppercase tracking-wider text-on-surface-variant font-semibold">PulseForm Engine v4.2</span>
+</div>
+<div class="flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface text-caption font-label-sm">
+<span>Paso 3 de 5</span>
+</div>
+</div>
+<!-- Progress Bar -->
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden mb-space-lg">
+<div class="bg-primary-container h-full rounded-full transition-all duration-700 ease-out" style="width: 65%;"></div>
+</div>
+<!-- Survey Question -->
+<div class="space-y-space-xs mb-space-lg">
+<span class="font-label-sm text-label-sm text-primary font-bold">Satisfacción de Cliente (CSAT)</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+                ¿Cómo calificarías tu experiencia general con nuestro producto?
+              </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Selecciona una puntuación de 1 a 5 para ayudarnos a calibrar el servicio.</p>
+</div>
+<!-- Interactive CSAT Pill Buttons -->
+<div class="grid grid-cols-5 gap-space-xs sm:gap-space-sm mb-space-lg" id="csat-options">
+<button class="csat-btn flex flex-col items-center justify-center p-space-sm rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container hover:shadow-sm transition-all group" data-score="1" type="button">
+<span class="text-2xl group-hover:scale-110 transition-transform">🙁</span>
+<span class="font-label-sm text-label-sm font-bold mt-1 text-on-surface-variant group-hover:text-primary">1</span>
+<span class="font-caption text-[10px] text-outline">Bajo</span>
+</button>
+<button class="csat-btn flex flex-col items-center justify-center p-space-sm rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container hover:shadow-sm transition-all group" data-score="2" type="button">
+<span class="text-2xl group-hover:scale-110 transition-transform">😐</span>
+<span class="font-label-sm text-label-sm font-bold mt-1 text-on-surface-variant group-hover:text-primary">2</span>
+<span class="font-caption text-[10px] text-outline">Regular</span>
+</button>
+<button class="csat-btn flex flex-col items-center justify-center p-space-sm rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container hover:shadow-sm transition-all group" data-score="3" type="button">
+<span class="text-2xl group-hover:scale-110 transition-transform">🙂</span>
+<span class="font-label-sm text-label-sm font-bold mt-1 text-on-surface-variant group-hover:text-primary">3</span>
+<span class="font-caption text-[10px] text-outline">Bien</span>
+</button>
+<button class="csat-btn flex flex-col items-center justify-center p-space-sm rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container hover:shadow-sm transition-all group" data-score="4" type="button">
+<span class="text-2xl group-hover:scale-110 transition-transform">😊</span>
+<span class="font-label-sm text-label-sm font-bold mt-1 text-on-surface-variant group-hover:text-primary">4</span>
+<span class="font-caption text-[10px] text-outline">Genial</span>
+</button>
+<button class="csat-btn selected flex flex-col items-center justify-center p-space-sm rounded-lg bg-primary-container text-on-primary shadow-md transition-all group" data-score="5" type="button">
+<span class="text-2xl scale-110 transition-transform">🤩</span>
+<span class="font-label-sm text-label-sm font-bold mt-1 text-on-primary">5</span>
+<span class="font-caption text-[10px] text-primary-fixed">Excelente</span>
+</button>
+</div>
+<!-- Instant Feedback Trigger -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface font-semibold">Respuesta inmediata</p>
+<p class="font-caption text-caption text-on-surface-variant">Lógica ramificada activada</p>
+</div>
+</div>
+<button class="px-space-md py-space-xs bg-primary-container text-on-primary font-label-sm text-label-sm rounded-lg hover:bg-tertiary-container transition-all flex items-center gap-1 shadow-sm">
+<span>Continuar</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+<!-- Bottom Floating Metrics pill -->
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-on-surface-variant">
+<div class="flex items-center gap-1.5 text-label-sm font-label-sm text-primary font-bold">
+<span class="material-symbols-outlined text-[18px] text-amber-500">local_fire_department</span>
+<span>Tasa de finalización: 89.4% 🔥</span>
+</div>
+<div class="flex items-center gap-1 text-caption font-caption text-outline">
+<span class="material-symbols-outlined text-[14px]">timer</span>
+<span>Tiempo prom: 1m 40s</span>
+</div>
+</div>
+</div>
+<!-- Micro Floater Badge -->
+<div class="hidden sm:flex absolute -bottom-5 -left-6 bg-surface-container-lowest p-space-sm rounded-lg shadow-[0_12px_24px_-6px_rgba(15,23,42,0.1)] items-center gap-space-sm z-20">
+<div class="w-9 h-9 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold">
+<span class="material-symbols-outlined text-[20px]">trending_up</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm font-bold text-on-surface">+40% Conversión</p>
+<p class="font-caption text-caption text-on-surface-variant">vs. Formularios estáticos</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SOCIAL PROOF / LOGOS BAR -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="w-full max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-center text-on-surface-variant font-bold mb-space-lg">
+        Más de 25,000 equipos analizan su experiencia con PulseForm
+      </p>
+<div class="flex flex-wrap items-center justify-center md:justify-between gap-space-lg opacity-85">
+<div class="flex items-center gap-space-xs font-headline-sm text-headline-sm font-bold text-outline">
+<span class="material-symbols-outlined text-primary text-[28px]">deployed_code</span>
+<span>TechCorp</span>
+</div>
+<div class="flex items-center gap-space-xs font-headline-sm text-headline-sm font-bold text-outline">
+<span class="material-symbols-outlined text-primary text-[28px]">flare</span>
+<span>Lumina</span>
+</div>
+<div class="flex items-center gap-space-xs font-headline-sm text-headline-sm font-bold text-outline">
+<span class="material-symbols-outlined text-primary text-[28px]">account_balance</span>
+<span>FinFlow</span>
+</div>
+<div class="flex items-center gap-space-xs font-headline-sm text-headline-sm font-bold text-outline">
+<span class="material-symbols-outlined text-primary text-[28px]">science</span>
+<span>InnovaLab</span>
+</div>
+<div class="flex items-center gap-space-xs font-headline-sm text-headline-sm font-bold text-outline">
+<span class="material-symbols-outlined text-primary text-[28px]">cloud</span>
+<span>CloudScale</span>
+</div>
+<div class="flex items-center gap-space-xs font-headline-sm text-headline-sm font-bold text-outline">
+<span class="material-symbols-outlined text-primary text-[28px]">bolt</span>
+<span>Veloce</span>
+</div>
+</div>
+</div>
+</section>
+<!-- VALUE PROPOSITION / FEATURES GRID -->
+<section class="w-full bg-surface py-space-3xl">
+<div class="w-full max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="text-center max-w-2xl mx-auto mb-space-2xl">
+<span class="px-space-md py-space-xs rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm font-bold uppercase tracking-wider inline-block mb-space-sm">
+          Plataforma Todo-en-Uno
+        </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight">
+          Todo lo que necesitas para recopilar feedback de alto impacto
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+          Elimina la fatiga del encuestado y obtén respuestas cualitativas y cuantitativas con una interfaz fluida e intuitiva.
+        </p>
+</div>
+<!-- Grid of 4 Core Pillars -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Feature 1 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_16px_rgba(15,23,42,0.04)] hover:shadow-[0_12px_28px_-6px_rgba(109,40,217,0.12)] hover:-translate-y-1 transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-space-md group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">alt_route</span>
+</div>
+<span class="inline-block px-space-xs py-0.5 rounded bg-primary-fixed text-on-primary-fixed-variant text-caption font-bold uppercase mb-space-xs">Dinámico</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Lógica condicional inteligente</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Salta preguntas según las respuestas previas para crear flujos dinámicos que se adaptan a cada perfil de usuario en tiempo real.
+            </p>
+</div>
+<div class="pt-space-md flex items-center text-primary font-label-sm text-label-sm font-semibold gap-1">
+<span>Explorar ramificaciones</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_16px_rgba(15,23,42,0.04)] hover:shadow-[0_12px_28px_-6px_rgba(109,40,217,0.12)] hover:-translate-y-1 transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-space-md group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">share_location</span>
+</div>
+<span class="inline-block px-space-xs py-0.5 rounded bg-primary-fixed text-on-primary-fixed-variant text-caption font-bold uppercase mb-space-xs">Omnicanal</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Distribución multicanal</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Comparte por enlace directo, código QR, ventanas emergentes en tu web o integrado nativamente en WhatsApp, email y SMS.
+            </p>
+</div>
+<div class="pt-space-md flex items-center text-primary font-label-sm text-label-sm font-semibold gap-1">
+<span>Ver métodos de envío</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_16px_rgba(15,23,42,0.04)] hover:shadow-[0_12px_28px_-6px_rgba(109,40,217,0.12)] hover:-translate-y-1 transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-space-md group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">analytics</span>
+</div>
+<span class="inline-block px-space-xs py-0.5 rounded bg-primary-fixed text-on-primary-fixed-variant text-caption font-bold uppercase mb-space-xs">En directo</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Análisis y reportes automáticos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Visualiza gráficos en tiempo real, calcula NPS instantáneamente y sintetiza opiniones libres con resúmenes semánticos asistidos por IA.
+            </p>
+</div>
+<div class="pt-space-md flex items-center text-primary font-label-sm text-label-sm font-semibold gap-1">
+<span>Ver dashboards</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+<!-- Feature 4 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_16px_rgba(15,23,42,0.04)] hover:shadow-[0_12px_28px_-6px_rgba(109,40,217,0.12)] hover:-translate-y-1 transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-space-md group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">hub</span>
+</div>
+<span class="inline-block px-space-xs py-0.5 rounded bg-primary-fixed text-on-primary-fixed-variant text-caption font-bold uppercase mb-space-xs">Ecosistema</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Integraciones en 1 clic</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Sincroniza cada respuesta con Slack, Notion, HubSpot, Zapier, Google Sheets y Webhooks sin escribir una sola línea de código.
+            </p>
+</div>
+<div class="pt-space-md flex items-center text-primary font-label-sm text-label-sm font-semibold gap-1">
+<span>Ver +50 conectores</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TEMPLATES SHOWCASE -->
+<section class="w-full bg-surface-container-low py-space-3xl">
+<div class="w-full max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-2xl gap-space-md">
+<div>
+<span class="px-space-md py-space-xs rounded-full bg-surface-container-highest text-primary font-label-sm text-label-sm font-bold uppercase tracking-wider inline-block mb-space-xs">
+            Ahorra horas de diseño
+          </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">
+            Plantillas probadas por expertos
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Inicia con estructuras validadas estadísticamente para maximizar tasas de finalización.
+          </p>
+</div>
+<!-- Pill Tabs Filter -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1" id="template-tabs">
+<button class="tab-btn px-space-md py-space-xs rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-semibold transition-all">Más populares</button>
+<button class="tab-btn px-space-md py-space-xs rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold hover:bg-surface-container-high transition-all">Satisfacción (CSAT/NPS)</button>
+<button class="tab-btn px-space-md py-space-xs rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold hover:bg-surface-container-high transition-all">Recursos humanos</button>
+<button class="tab-btn px-space-md py-space-xs rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold hover:bg-surface-container-high transition-all">Investigación producto</button>
+</div>
+</div>
+<!-- 3 Template Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Template 1: NPS Trimestral -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_rgba(15,23,42,0.04)] hover:shadow-[0_12px_24px_-4px_rgba(109,40,217,0.12)] transition-all flex flex-col group">
+<div class="relative h-48 bg-gradient-to-br from-primary-fixed via-surface-container to-surface-container-high p-space-md flex flex-col justify-between overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover mix-blend-multiply opacity-30 group-hover:scale-105 transition-transform duration-500" data-alt="Modern clean UI mockup showing a minimalist Net Promoter Score question with numbers 0 to 10 on a soft violet card background with high contrast purple accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCffvE9tKeARarpgPI7mJgTW6OTUAHhZGQe2GJ9tutdYE4PZKy3YppGNVXm8nwiCfALuuc_PdsigkhaswhDomujFOlDc3oWElhZbLi-xof1_beGQBN1HNKFn7gUUEMoqyQDXwx8lzCvj4NB2GPI04AQG-c0nYSOtIcIFCVM6UL52rXcur7cl9etaT05mUFtZh7QCaAeKi8bTFUpKQDpgIjDg07wiyrn5SGIahOdiVXdUEF9Dzl7PY69NA"/>
+<div class="relative z-10 flex items-center justify-between">
+<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest text-primary text-caption font-bold shadow-sm">NPS® Benchmark</span>
+<span class="w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</span>
+</div>
+<div class="relative z-10 bg-surface-container-lowest/90 backdrop-blur rounded-lg p-space-sm flex items-center justify-between">
+<span class="font-caption text-caption text-on-surface font-semibold">¿Recomendarías PulseForm?</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">10 / 10</span>
+</div>
+</div>
+<div class="p-space-lg flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-space-sm mb-space-xs text-on-surface-variant">
+<span class="inline-flex items-center gap-1 font-caption text-caption font-medium bg-surface-container px-2 py-0.5 rounded">
+<span class="material-symbols-outlined text-[14px]">schedule</span> 2 min
+                </span>
+<span class="inline-flex items-center gap-1 font-caption text-caption font-medium bg-surface-container px-2 py-0.5 rounded">
+<span class="material-symbols-outlined text-[14px]">format_list_bulleted</span> 4 preguntas
+                </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">NPS Trimestral de Clientes</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Mide la lealtad de tus cuentas, categoriza automáticamente promotores y detractores con flujos de retención.
+              </p>
+</div>
+<div class="pt-space-md mt-space-sm">
+<a class="w-full h-10 rounded-lg bg-surface-container text-primary font-label-sm text-label-sm flex items-center justify-center gap-1 group-hover:bg-primary-container group-hover:text-on-primary transition-colors" data-path="plantillas" href="#">
+<span>Usar plantilla gratis</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Template 2: Clima Laboral -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_rgba(15,23,42,0.04)] hover:shadow-[0_12px_24px_-4px_rgba(109,40,217,0.12)] transition-all flex flex-col group">
+<div class="relative h-48 bg-gradient-to-br from-secondary-fixed via-surface-container to-surface-container-highest p-space-md flex flex-col justify-between overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover mix-blend-multiply opacity-30 group-hover:scale-105 transition-transform duration-500" data-alt="Warm modern office setting with blurred employees collaborating happily, superimposed with clean purple translucent rating badges and survey cards" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkK7er0doxuFL1uwLjSXPdTQ9ZCOsNJY98xF-YfijjBaPYkqB9bCBCNsU5vfMKe0kmiSprwZAQFChba0LRgELH4na8Ni9mN5MQP1veWf6M5NKadnds4QggGJQ7pBUBD13PYdNSfQd-uSQlkkzyXAPUR84hMPMFyOVAGWEK6FRxCR36uP6UEJneBenLNvNcePOMOlKF192W8EFWhJXh3S6J3ZYJWH9l1FokVTQJRVDo1GZ_u1_JWmjzPQ"/>
+<div class="relative z-10 flex items-center justify-between">
+<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest text-primary text-caption font-bold shadow-sm">Recursos Humanos</span>
+<span class="w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</span>
+</div>
+<div class="relative z-10 bg-surface-container-lowest/90 backdrop-blur rounded-lg p-space-sm flex items-center justify-between">
+<span class="font-caption text-caption text-on-surface font-semibold">100% Anónimo &amp; Seguro</span>
+<span class="font-label-sm text-label-sm text-emerald-600 font-bold">Activo</span>
+</div>
+</div>
+<div class="p-space-lg flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-space-sm mb-space-xs text-on-surface-variant">
+<span class="inline-flex items-center gap-1 font-caption text-caption font-medium bg-surface-container px-2 py-0.5 rounded">
+<span class="material-symbols-outlined text-[14px]">schedule</span> 4 min
+                </span>
+<span class="inline-flex items-center gap-1 font-caption text-caption font-medium bg-surface-container px-2 py-0.5 rounded">
+<span class="material-symbols-outlined text-[14px]">format_list_bulleted</span> 12 preguntas
+                </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Evaluación de Clima y eNPS</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Descubre el pulso anónimo del equipo, satisfacción con líderes, bienestar y oportunidades de mejora cultural.
+              </p>
+</div>
+<div class="pt-space-md mt-space-sm">
+<a class="w-full h-10 rounded-lg bg-surface-container text-primary font-label-sm text-label-sm flex items-center justify-center gap-1 group-hover:bg-primary-container group-hover:text-on-primary transition-colors" data-path="plantillas" href="#">
+<span>Usar plantilla gratis</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Template 3: Post-Compra E-commerce -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_rgba(15,23,42,0.04)] hover:shadow-[0_12px_24px_-4px_rgba(109,40,217,0.12)] transition-all flex flex-col group">
+<div class="relative h-48 bg-gradient-to-br from-primary-fixed-dim via-surface-container to-surface-variant p-space-md flex flex-col justify-between overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover mix-blend-multiply opacity-30 group-hover:scale-105 transition-transform duration-500" data-alt="Modern e-commerce package delivery and unboxing moment with elegant violet lighting and minimal order review interface elements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTs8vsccqSlXNxJ-cI5ESJRlY4Cph-MNQfsf3X5VyeLkQBY003xY7WTlEcQpZ1b8oYkvSrP6fnvff8-5xgCBdH-PuBuS6iWqlY_29SQvwQLgZJVI3RTsbdCKO6-oai6RdhCSnh8Jpsvq5vn5EHjzjpimM_uGyrypHwuWees6geYVERAsz9WS4URrfFrpYfcKNVYSogX-rWMj39O3mwlybCpbhaQqYJH4Whv6c3KQVTAPQ3U7iL4Vjifw"/>
+<div class="relative z-10 flex items-center justify-between">
+<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest text-primary text-caption font-bold shadow-sm">E-commerce CX</span>
+<span class="w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+</span>
+</div>
+<div class="relative z-10 bg-surface-container-lowest/90 backdrop-blur rounded-lg p-space-sm flex items-center justify-between">
+<span class="font-caption text-caption text-on-surface font-semibold">Tiempos de entrega &amp; Calidad</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">5 Estrellas</span>
+</div>
+</div>
+<div class="p-space-lg flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-space-sm mb-space-xs text-on-surface-variant">
+<span class="inline-flex items-center gap-1 font-caption text-caption font-medium bg-surface-container px-2 py-0.5 rounded">
+<span class="material-symbols-outlined text-[14px]">schedule</span> 1.5 min
+                </span>
+<span class="inline-flex items-center gap-1 font-caption text-caption font-medium bg-surface-container px-2 py-0.5 rounded">
+<span class="material-symbols-outlined text-[14px]">format_list_bulleted</span> 5 preguntas
+                </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">Feedback Post-Compra E-commerce</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Evalúa empaque, logística y expectativa de producto justo tras la entrega mediante triggers automáticos por correo o SMS.
+              </p>
+</div>
+<div class="pt-space-md mt-space-sm">
+<a class="w-full h-10 rounded-lg bg-surface-container text-primary font-label-sm text-label-sm flex items-center justify-center gap-1 group-hover:bg-primary-container group-hover:text-on-primary transition-colors" data-path="plantillas" href="#">
+<span>Usar plantilla gratis</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- METRICS & ROI HIGHLIGHT -->
+<section class="w-full bg-surface py-space-3xl">
+<div class="w-full max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="bg-gradient-to-br from-primary via-primary-container to-secondary rounded-xl text-on-primary p-space-xl lg:p-space-2xl shadow-xl relative overflow-hidden">
+<!-- Decorative Ambient Vector Shapes -->
+<div class="absolute -right-20 -top-20 w-96 h-96 bg-white/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute -left-20 -bottom-20 w-96 h-96 bg-secondary-container/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="relative z-10 max-w-3xl mb-space-2xl">
+<span class="px-space-md py-space-xs rounded-full bg-white/15 backdrop-blur text-on-primary font-label-sm text-label-sm font-semibold uppercase tracking-wider inline-block mb-space-xs">
+            Rendimiento Medible
+          </span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-primary">
+            Resultados tangibles desde la primera semana de despliegue
+          </h2>
+<p class="font-body-lg text-body-lg text-on-primary-container mt-space-xs">
+            Compara cómo la experiencia conversacional y sin fricción de PulseForm supera a los antiguos formularios planos.
+          </p>
+</div>
+<div class="relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Metric 1 -->
+<div class="bg-white/10 backdrop-blur-md rounded-lg p-space-lg flex flex-col justify-between transition-all hover:bg-white/15">
+<div>
+<div class="font-display-hero text-display-hero font-extrabold tracking-tight text-white mb-space-xs">+40%</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-primary-fixed mb-space-xs">Mayor tasa de respuesta</h3>
+<p class="font-body-sm text-body-sm text-on-primary-container">
+                Los participantes disfrutan una experiencia fluida pregunta a pregunta que reduce el abandono prematuro.
+              </p>
+</div>
+<div class="pt-space-md flex items-center gap-1 text-label-sm font-label-sm text-emerald-300">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Validado en A/B Tests</span>
+</div>
+</div>
+<!-- Metric 2 -->
+<div class="bg-white/10 backdrop-blur-md rounded-lg p-space-lg flex flex-col justify-between transition-all hover:bg-white/15">
+<div>
+<div class="font-display-hero text-display-hero font-extrabold tracking-tight text-white mb-space-xs">1.2M+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-primary-fixed mb-space-xs">Respuestas mensuales</h3>
+<p class="font-body-sm text-body-sm text-on-primary-container">
+                Escala global sin caídas de rendimiento, soportando picos masivos de tráfico en lanzamientos de producto.
+              </p>
+</div>
+<div class="pt-space-md flex items-center gap-1 text-label-sm font-label-sm text-emerald-300">
+<span class="material-symbols-outlined text-[18px]">speed</span>
+<span>Baja latencia global</span>
+</div>
+</div>
+<!-- Metric 3 -->
+<div class="bg-white/10 backdrop-blur-md rounded-lg p-space-lg flex flex-col justify-between transition-all hover:bg-white/15">
+<div>
+<div class="font-display-hero text-display-hero font-extrabold tracking-tight text-white mb-space-xs">3x</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-primary-fixed mb-space-xs">Más rápido de crear</h3>
+<p class="font-body-sm text-body-sm text-on-primary-container">
+                Editor sin código WYSIWYG asistido por IA para armar encuestas complejas en menos de 5 minutos.
+              </p>
+</div>
+<div class="pt-space-md flex items-center gap-1 text-label-sm font-label-sm text-emerald-300">
+<span class="material-symbols-outlined text-[18px]">timer</span>
+<span>Zero-code builder</span>
+</div>
+</div>
+<!-- Metric 4 -->
+<div class="bg-white/10 backdrop-blur-md rounded-lg p-space-lg flex flex-col justify-between transition-all hover:bg-white/15">
+<div>
+<div class="font-display-hero text-display-hero font-extrabold tracking-tight text-white mb-space-xs">99.9%</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-primary-fixed mb-space-xs">Uptime &amp; Seguridad</h3>
+<p class="font-body-sm text-body-sm text-on-primary-container">
+                Cumplimiento estricto de RGPD europeo, SOC2 Type II, cifrado SSL en reposo y tránsito.
+              </p>
+</div>
+<div class="pt-space-md flex items-center gap-1 text-label-sm font-label-sm text-emerald-300">
+<span class="material-symbols-outlined text-[18px]">security</span>
+<span>GDPR / ISO 27001</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TESTIMONIALS / OPINIONS -->
+<section class="w-full bg-surface-container-low py-space-3xl">
+<div class="w-full max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="text-center max-w-xl mx-auto mb-space-2xl">
+<span class="px-space-md py-space-xs rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm font-bold uppercase tracking-wider inline-block mb-space-xs">
+          Testimonios
+        </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">
+          Lo que dicen los líderes de experiencia
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Quote 1 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_16px_rgba(15,23,42,0.04)] flex flex-col justify-between">
+<div>
+<div class="flex text-amber-500 mb-space-md">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic mb-space-md">
+              “Cambiamos Typeform por PulseForm en todo nuestro producto SaaS. La tasa de finalización de nuestro onboarding subió un 42% y la integración con Slack alerta al equipo de soporte en segundos ante una mala puntuación.”
+            </p>
+</div>
+<div class="flex items-center gap-space-sm pt-space-sm">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary font-bold text-headline-sm">
+              CM
+            </div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-bold">Camila Morales</p>
+<p class="font-caption text-caption text-on-surface-variant">Head of Customer Experience en FinFlow</p>
+</div>
+</div>
+</div>
+<!-- Quote 2 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_16px_rgba(15,23,42,0.04)] flex flex-col justify-between">
+<div>
+<div class="flex text-amber-500 mb-space-md">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic mb-space-md">
+              “La síntesis semántica con inteligencia artificial nos ahorra cerca de 15 horas a la semana leyendo comentarios abiertos. Ahora entendemos los dolores reales de los usuarios sin procesar hojas de cálculo interminables.”
+            </p>
+</div>
+<div class="flex items-center gap-space-sm pt-space-sm">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary font-bold text-headline-sm">
+              JA
+            </div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-bold">Javier Andrade</p>
+<p class="font-caption text-caption text-on-surface-variant">Lead Product Manager en InnovaLab</p>
+</div>
+</div>
+</div>
+<!-- Quote 3 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_16px_rgba(15,23,42,0.04)] flex flex-col justify-between">
+<div>
+<div class="flex text-amber-500 mb-space-md">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic mb-space-md">
+              “Increíblemente limpio y veloz. Para una startup en fase de crecimiento, tener feedback rápido de encuestas de validación antes de construir features nos ha ahorrado meses de desarrollo equivocado.”
+            </p>
+</div>
+<div class="flex items-center gap-space-sm pt-space-sm">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface font-bold text-headline-sm">
+              SR
+            </div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-bold">Sofía Restrepo</p>
+<p class="font-caption text-caption text-on-surface-variant">Co-Founder &amp; CPO en Veloce</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FINAL CALL TO ACTION (CTA BANNER) -->
+<section class="w-full bg-surface py-space-3xl">
+<div class="w-full max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="relative bg-gradient-to-r from-surface-container-lowest via-surface-container-low to-surface-container p-space-xl lg:p-space-2xl rounded-xl shadow-[0_12px_32px_rgba(109,40,217,0.08)] overflow-hidden text-center flex flex-col items-center">
+<!-- Subtle Purple Radial Backdrop -->
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[600px] h-[350px] bg-primary-fixed-dim/30 rounded-full blur-[90px] pointer-events-none"></div>
+<div class="relative z-10 max-w-2xl">
+<span class="px-space-md py-space-xs rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm font-bold uppercase tracking-wider inline-block mb-space-sm">
+            Comienza en menos de 60 segundos
+          </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight mb-space-sm">
+            Empieza a recopilar opiniones valiosas hoy mismo
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-space-xl">
+            Crea tu primera encuesta interactiva, conecta tus herramientas y toma decisiones basadas en lo que tus usuarios realmente sienten.
+          </p>
+<!-- Email Input Capture Form -->
+<form class="w-full max-w-md mx-auto flex flex-col sm:flex-row gap-space-xs sm:gap-2 mb-space-sm" onsubmit="event.preventDefault(); alert('¡Gracias por registrarte en PulseForm! Te enviaremos el enlace de activación.');">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">mail</span>
+<input class="w-full h-12 pl-10 pr-4 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md shadow-sm outline-none focus:ring-2 focus:ring-primary-container transition-all" placeholder="Ingresa tu correo laboral..." required="" type="email"/>
+</div>
+<button class="h-12 px-space-lg rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-semibold hover:bg-tertiary-container shadow-[0_4px_14px_rgba(109,40,217,0.3)] transition-all shrink-0" type="submit">
+              Crear encuesta gratis
+            </button>
+</form>
+<!-- Reassurance Points -->
+<div class="flex flex-wrap items-center justify-center gap-space-md text-on-surface-variant font-caption text-caption pt-space-xs">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-emerald-600 text-[16px]">check_circle</span>
+              Sin tarjeta de crédito requerida
+            </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-emerald-600 text-[16px]">check_circle</span>
+              Plan gratuito disponible para siempre
+            </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-emerald-600 text-[16px]">check_circle</span>
+              Instalación sin código
+            </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Interactive Survey CSAT Selector Demonstration
+  document.addEventListener('DOMContentLoaded', () => {
+    const csatButtons = document.querySelectorAll('#csat-options .csat-btn');
+    csatButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        csatButtons.forEach(b => {
+          b.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-md');
+          b.classList.add('bg-surface-container-low', 'text-on-surface');
+          const numberText = b.querySelector('.font-label-sm');
+          if (numberText) {
+            numberText.classList.remove('text-on-primary');
+            numberText.classList.add('text-on-surface-variant');
+          }
+          const labelText = b.querySelector('.font-caption');
+          if (labelText) {
+            labelText.classList.remove('text-primary-fixed');
+            labelText.classList.add('text-outline');
+          }
+          const emoji = b.querySelector('span:first-child');
+          if (emoji) emoji.classList.remove('scale-110');
+        });
+
+        btn.classList.remove('bg-surface-container-low', 'text-on-surface');
+        btn.classList.add('bg-primary-container', 'text-on-primary', 'shadow-md');
+        const activeNumber = btn.querySelector('.font-label-sm');
+        if (activeNumber) {
+          activeNumber.classList.remove('text-on-surface-variant');
+          activeNumber.classList.add('text-on-primary');
+        }
+        const activeLabel = btn.querySelector('.font-caption');
+        if (activeLabel) {
+          activeLabel.classList.remove('text-outline');
+          activeLabel.classList.add('text-primary-fixed');
+        }
+        const activeEmoji = btn.querySelector('span:first-child');
+        if (activeEmoji) activeEmoji.classList.add('scale-110');
+      });
+    });
+
+    // Template Tab Filter switching state
+    const templateTabs = document.querySelectorAll('#template-tabs .tab-btn');
+    templateTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        templateTabs.forEach(t => {
+          t.classList.remove('bg-primary-container', 'text-on-primary');
+          t.classList.add('bg-surface-container', 'text-on-surface');
+        });
+        tab.classList.remove('bg-surface-container', 'text-on-surface');
+        tab.classList.add('bg-primary-container', 'text-on-primary');
+      });
+    });
+
+    // Interactive Demo trigger alert
+    const btnDemo = document.getElementById('btn-open-demo');
+    if (btnDemo) {
+      btnDemo.addEventListener('click', () => {
+        const surveyCard = document.querySelector('#csat-options');
+        if (surveyCard) {
+          surveyCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          surveyCard.classList.add('ring-4', 'ring-primary/40');
+          setTimeout(() => {
+            surveyCard.classList.remove('ring-4', 'ring-primary/40');
+          }, 1200);
+        }
+      });
+    }
+  });
+</script></main><footer class="w-full bg-surface-container-low text-on-surface-variant pt-space-3xl pb-space-2xl"><div class="w-full max-w-[1280px] mx-auto px-margin-mobile lg:px-margin"><div class="grid grid-cols-2 md:grid-cols-5 gap-gutter mb-space-2xl"><div class="col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><img alt="PulseForm Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1W6g7UcTkBaRZsiGEAa5lLTehtYd9FNFgiwKFzjq3mkXGq4G610QUudRP9WtCNhY3RQm1Ew8zBkpGNU19-1pfOfH9QwX3ECGArVwDSbJxzgfz-n7K51tLU1zFFRo34_qTuKjkWQZbJXfqiGr1E937ADGsCsbQ7r_U0NNIhxH9DxJm7IjfQjxwYZNW2LUCoDPv6WgWifh7VWeiE0saObxDsuG62fxMe9utW5MLmu3iInTV3w0ow4TjT5PiZG"/><span class="font-headline-sm text-headline-sm text-primary font-bold">PulseForm</span></div><p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">Plataforma líder en recopilación de opiniones, encuestas conversacionales e inteligencia de clientes para equipos impulsados por datos.</p><div class="flex items-center gap-space-sm pt-space-xs"><a aria-label="Comunidad" class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-all" href="#"><span class="material-symbols-outlined text-[18px]">public</span></a><a aria-label="Canal" class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-all" href="#"><span class="material-symbols-outlined text-[18px]">share</span></a><a aria-label="Soporte" class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-all" href="#"><span class="material-symbols-outlined text-[18px]">mail</span></a></div></div><div class="flex flex-col gap-space-sm"><h3 class="font-label-md text-label-md text-on-surface font-semibold">Producto</h3><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="caracteristicas" href="#">Características</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="plantillas" href="#">Plantillas</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="integraciones" href="#">Integraciones</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="precios" href="#">Precios</a></div><div class="flex flex-col gap-space-sm"><h3 class="font-label-md text-label-md text-on-surface font-semibold">Casos de uso</h3><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="casos-de-uso" href="#">Investigación UX</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="casos-de-uso" href="#">Satisfacción NPS</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="casos-de-uso" href="#">Comentarios de producto</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="casos-de-uso" href="#">Equipos enterprise</a></div><div class="flex flex-col gap-space-sm"><h3 class="font-label-md text-label-md text-on-surface font-semibold">Recursos y Legal</h3><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="recursos" href="#">Guías y Blog</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="terminos" href="#">Términos de servicio</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="privacidad" href="#">Privacidad y cookies</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="seguridad" href="#">Centro de seguridad</a></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md"><p class="font-caption text-caption text-on-surface-variant">© 2025 PulseForm Technologies Inc. Todos los derechos reservados.</p><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px] text-on-surface-variant">language</span><span class="font-label-sm text-label-sm text-on-surface-variant">Español (Latinoamérica)</span></div></div></div></footer></body></html>
